@@ -1,4 +1,4 @@
-# 📘 Finance Tracker Wiki
+# 📘 TGA Tax Tracker Wiki
 
 Welcome to the finance_tracker wiki!
 
